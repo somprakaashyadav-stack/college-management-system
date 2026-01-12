@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>College Management System</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial;
+    background-image: url("cu.jpg");
+    background-size: cover;
+}
+
+.box {
+    width: 420px;
+    background: rgba(255,255,255,0.9);
+    padding: 20px;
+    margin: 80px auto;
+    border-radius: 10px;
+}
+
+input, button {
+    width: 100%;
+    padding: 8px;
+    margin: 6px 0;
+}
+
+button {
+    background: green;
+    color: white;
+    border: none;
+}
+</style>
+</head>
+
+<body>
+<div class="box">
+<h2>College Management System</h2>
+
+<form action="/cgi-bin/student.cgi" method="post">
+
+First Name:
+<input type="text" name="fname">
+
+Last Name:
+<input type="text" name="lname">
+
+Roll Number:
+<input type="number" name="roll">
+
+CGPA:
+<input type="text" name="cgpa">
+
+Course IDs:
+<input type="number" name="c1">
+<input type="number" name="c2">
+<input type="number" name="c3">
+<input type="number" name="c4">
+<input type="number" name="c5">
+
+<button type="submit">Add Student</button>
+
+</form>
+</div>
+</body>
+</html>
